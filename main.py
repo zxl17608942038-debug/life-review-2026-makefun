@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Funniest One-Line Review of Your Own Life in 2026 - one-liner for the make.fun bounty.
 
-Critic review of my own 2026: sequel nobody asked for, lead actor keeps napping through plot twists.
+Critic review of my own 2026: no plot, no budget, naps improvised, snacks carried the season.
 """
 import os
 from pathlib import Path
 
-LINE = 'Two stars: 2026 kept the same lead actor, cut the plot, and let him nap through the twists like they were ad breaks.'
+LINE = '2026 review: no plot, no budget, lead actor improvising naps — somehow the snacks carried the whole season.'
 LIMIT = 160
 
 
