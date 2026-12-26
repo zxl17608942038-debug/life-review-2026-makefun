@@ -6,7 +6,7 @@ Critic review of my own 2026: no plot, no budget, naps improvised, snacks carrie
 import os
 from pathlib import Path
 
-LINE = '2026 review: no plot, no budget, lead actor improvising naps — somehow the snacks carried the whole season.'
+LINE = 'Two stars: 2026 had no plot, no budget, and a lead who napped while the snacks carried the season.'
 LIMIT = 160
 
 

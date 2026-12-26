@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/zxl17608942038-debug/life-review-2026-makefun/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 [![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd/zxl17608942038-debug/life-review-2026-makefun/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd)
 
-An original one-liner (116 characters, under the 160 limit), written to `entry.txt` by `main.py`.
+An original one-liner (98 characters, under the 160 limit), written to `entry.txt` by `main.py`.
 
 ## Run it
 
