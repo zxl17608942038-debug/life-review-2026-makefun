@@ -6,7 +6,7 @@ Critic review of my own 2026: sequel nobody asked for, lead actor keeps napping 
 import os
 from pathlib import Path
 
-LINE = "2026 was a sequel nobody asked for: same lead actor, thinner plot, and he naps through every twist like it's a sponsor break."
+LINE = 'Two stars: 2026 kept the same lead actor, cut the plot, and let him nap through the twists like they were ad breaks.'
 LIMIT = 160
 
 
