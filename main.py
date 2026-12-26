@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Funniest One-Line Review of Your Own Life in 2026 - one-liner for the make.fun bounty.
 
-Critic review of my own 2026: no plot, no budget, naps improvised, snacks carried the season.
+A two-star critic verdict on my 2026, where the snacks out-acted the lead.
 """
 import os
 from pathlib import Path
